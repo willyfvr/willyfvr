@@ -1,4 +1,6 @@
-## Hi there 👋
+[![Read in Spanish(https://shields.io)](README.es.md)
+
+## Hi there 👋 my name is VICTOR FATTOR
 
 <!--
 **willyfvr/willyfvr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
