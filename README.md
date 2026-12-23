@@ -1,4 +1,4 @@
-[![Read in Spanish(https://shields.io)](README.es.md)
+[![Read in Spanish(https://shields.io)](README.es.md)]
 
 ## Hi there 👋 my name is VICTOR FATTOR
 
